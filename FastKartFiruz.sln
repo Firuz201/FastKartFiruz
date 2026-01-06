@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FastKartFiruz", "FastKartFiruz\FastKartFiruz.csproj", "{211CB0D5-0D7E-4426-98F6-56DCC99657FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{211CB0D5-0D7E-4426-98F6-56DCC99657FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{211CB0D5-0D7E-4426-98F6-56DCC99657FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{211CB0D5-0D7E-4426-98F6-56DCC99657FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{211CB0D5-0D7E-4426-98F6-56DCC99657FB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D36B14C0-FD09-4CFB-B050-8A0131909D20}
+	EndGlobalSection
+EndGlobal
